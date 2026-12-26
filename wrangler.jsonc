@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "victory-2028-independent",
+  "main": "independent/worker.mjs",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {"directory": "./dist-independent", "binding": "ASSETS", "run_worker_first": true},
+  "d1_databases": [{"binding": "DB", "database_name": "victory-2028-db", "database_id": "REPLACE_WITH_YOUR_NEW_DATABASE_ID", "migrations_dir": "drizzle", "remote": true}],
+  "r2_buckets": [{"binding": "BUCKET", "bucket_name": "victory-2028-files", "remote": true}],
+  "vars": {"ACCESS_TEAM_DOMAIN": "", "ACCESS_AUD": "", "OWNER_EMAIL": ""},
+  "observability": {"enabled": false}
+}

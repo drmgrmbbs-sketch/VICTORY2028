@@ -1,0 +1,24 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const source=path.resolve('public'), root=path.resolve('dist-independent');
+await fs.rm(root,{recursive:true,force:true});
+await fs.cp(source,root,{recursive:true});
+const studio=path.join(root,'studio');
+let html=await fs.readFile(path.join(studio,'index.html'),'utf8');
+const scripts=[...html.matchAll(/<script defer src="([^"]+)"><\/script>/g)].map(m=>m[1]);
+const styles=[...html.matchAll(/<link rel="stylesheet" href="([^"]+)">/g)].map(m=>m[1]);
+// Preserve exactly the current production optimizer's extra modules and order.
+const extra=['og17','og-trains','og-atlas','og-atlas-reference','og-speed','og-visuals','castle-home','stability17','patch170','carousel171-data','carousel171','trains171','refine172','refine173'];
+scripts.splice(scripts.indexOf('performance-ready.js'),0,...extra.map(p=>p+'.js'));
+styles.push(...['og17','og-trains','og-atlas','og-speed','og-visuals','castle-home','stability17','patch170','carousel171','refine172','refine173'].map(p=>p+'.css'));
+const js=(await Promise.all(scripts.map(p=>fs.readFile(path.join(studio,p),'utf8')))).join('\n;\n');
+const css=(await Promise.all(styles.map(p=>fs.readFile(path.join(studio,p),'utf8')))).join('\n');
+const hash=crypto.createHash('sha256').update(js+css).digest('hex').slice(0,12);
+await fs.writeFile(path.join(studio,`studio-${hash}.js`),js);
+await fs.writeFile(path.join(studio,`studio-${hash}.css`),css);
+let firstJS=true, firstCSS=true;
+html=html.replace(/<script defer src="([^"]+)"><\/script>/g,()=>firstJS?(firstJS=false,`<script defer src="studio-${hash}.js"></script>`):'');
+html=html.replace(/<link rel="stylesheet" href="([^"]+)">/g,()=>firstCSS?(firstCSS=false,`<link rel="stylesheet" href="studio-${hash}.css">`):'');
+await fs.writeFile(path.join(studio,'index.html'),html);
+console.log(`Independent assets built: ${scripts.length} scripts, ${styles.length} styles. No ChatGPT build service required.`);

@@ -1,0 +1,20 @@
+{
+  "name": "victory-2028-independent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node independent/build.mjs",
+    "test": "node --test independent/*.test.mjs",
+    "dev": "npm run build && wrangler dev --var LOCAL_DEV_AUTH:true --var LOCAL_DEV_READ_ONLY:true",
+    "deploy": "node independent/preflight.mjs && npm run build && wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply DB --remote",
+    "check": "node independent/preflight.mjs",
+    "dev:local": "npm run build && wrangler dev --local"
+  },
+  "devDependencies": {
+    "wrangler": "4.92.0"
+  }
+}
