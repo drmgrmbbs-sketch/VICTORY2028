@@ -1,0 +1,3 @@
+.og-ascent.studio-offscreen *,html.studio-hidden .og-ascent *,html.studio-hidden .og-rail-wrap *,html.studio-hidden .appearance-motion-preview *{animation-play-state:paused!important}
+/* Reserve the intrinsic aspect ratio before optional card images decode. */
+.og-subject>img,.og-map-card>img{aspect-ratio:8/5}

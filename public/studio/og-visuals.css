@@ -1,0 +1,4 @@
+.og-subject-art{display:grid!important;place-items:center;aspect-ratio:8/5;padding:20px!important;background:radial-gradient(ellipse at 75% 10%,color-mix(in srgb,var(--og-subject-accent) 20%,transparent),transparent 65%),var(--surface);color:var(--og-subject-accent);border-bottom:1px solid var(--line)}
+.og-subject-art svg{width:64px;height:64px;filter:drop-shadow(0 6px 8px color-mix(in srgb,var(--og-subject-accent) 15%,transparent))}
+html[data-theme=dark] .og-subject-art{color:color-mix(in srgb,var(--og-subject-accent) 55%,white)}
+.og-map-card>img{object-fit:contain!important;background:#d5e7ec}

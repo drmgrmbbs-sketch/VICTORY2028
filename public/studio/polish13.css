@@ -1,0 +1,48 @@
+/* Quiet hierarchy, aligned reading cards, and meaningful sequential movement. */
+.v11-author{gap:20px;align-items:center;margin:4px 0 22px}
+.v11-author img{width:108px;height:130px;flex:0 0 108px;object-fit:contain;object-position:center;border-radius:18px;background:var(--raised);border:4px solid var(--surface);outline:1px solid var(--line);box-shadow:0 7px 22px #0c291617}
+.v11-author>div{min-width:0}.v11-author b{font-size:1rem;line-height:1.4;overflow-wrap:anywhere;font-weight:600}.v11-author small{font-size:.7rem;line-height:1.5;margin-top:8px}
+.v11-author-placeholder{width:108px;height:130px;flex:0 0 108px;border-radius:18px;background:var(--raised);font-size:1.4rem}
+.v11-reading-heading{align-items:baseline;flex-wrap:wrap;gap:8px 18px;margin-bottom:22px}
+.v11-reading-heading .eyebrow{font-size:.62rem;letter-spacing:.13em}.v11-reading-heading>small{font-size:.67rem;color:var(--muted)}
+#page .v11-thought blockquote{margin:0 0 22px;font-size:clamp(1.22rem,1.8vw,1.7rem)!important;letter-spacing:-.015em;max-width:36ch}
+.v11-reading-bottom{border-top:1px solid var(--line);padding-top:15px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.v11-reading-bottom .wisdom-tags{margin:0}.v11-reading-bottom details{max-width:100%}
+.v1-title{gap:16px;align-items:baseline}.v1-title h1{margin-bottom:0}.v1-title p{max-width:58ch}
+.cardhead,.v11-section-title{align-items:baseline;gap:14px 22px;flex-wrap:wrap}.cardhead>div,.v11-section-title>div{min-width:0}.cardhead .actions{flex-wrap:wrap}
+#page .cardhead h2,#page .v11-section-title h2{margin-bottom:0}#page .cardhead p{margin-top:9px}
+.eyebrow{font-weight:650}.v11-section-title .eyebrow,.v11-reading-heading .eyebrow{color:var(--muted)}
+.v1-link-card p,.house-book-info p,.v11-notice p{line-height:var(--reading-line);overflow-wrap:anywhere}
+.v13-ascent .v11-ascent-diagram{overflow:visible}.v13-step-edge{opacity:0;pointer-events:none}
+html[data-motion=auto] .v13-ascent .v11-ascent-step{animation:v13-step-lift 20s cubic-bezier(.22,.7,.25,1) infinite both!important;transform-box:fill-box;transform-origin:center}
+html[data-motion=auto] .v13-ascent .v13-step-edge{animation:v13-step-light 20s ease-in-out infinite both}
+html[data-motion=auto] .v13-ascent .s1,html[data-motion=auto] .v13-ascent .s1 .v13-step-edge{animation-delay:0s!important}
+html[data-motion=auto] .v13-ascent .s2,html[data-motion=auto] .v13-ascent .s2 .v13-step-edge{animation-delay:4s!important}
+html[data-motion=auto] .v13-ascent .s3,html[data-motion=auto] .v13-ascent .s3 .v13-step-edge{animation-delay:8s!important}
+html[data-motion=auto] .v13-ascent .s4,html[data-motion=auto] .v13-ascent .s4 .v13-step-edge{animation-delay:12s!important}
+@keyframes v13-step-lift{0%,20%,100%{transform:translateY(0)}5%,13%{transform:translateY(-9px)}}
+@keyframes v13-step-light{0%,20%,100%{opacity:0}5%,13%{opacity:.55}}
+/* Keep the original composition; larger SVG lettering stays sharp on phones. */
+@media(max-width:650px){
+ .v13-ascent{gap:12px;padding:22px 16px 12px}
+ .v13-ascent .v11-ascent-copy{padding:0 2px;column-gap:16px;grid-template-columns:1fr 1fr}
+ #page .v13-ascent .v11-ascent-copy h2{font-size:clamp(1.5rem,6.5vw,1.8rem)!important;line-height:1.15}
+ .v13-ascent .v11-ascent-copy p{font-size:.75rem;line-height:1.65}
+ .v13-ascent .v11-ascent-diagram{min-height:0;max-height:260px}
+ .v13-ascent .v11-ascent-step text{font-size:26px;letter-spacing:.7px;transform:translate(30px,6px)}
+ .v13-ascent .v11-ascent-goal text{font-size:21px;letter-spacing:1.4px}
+}
+html[data-motion=gentle] .v13-ascent .v11-ascent-step,html[data-motion=reduce] .v13-ascent .v11-ascent-step,html[data-motion=gentle] .v13-step-edge,html[data-motion=reduce] .v13-step-edge{animation:none!important;transform:none!important}
+.v13-ascent.studio-offscreen .v11-ascent-step,.v13-ascent.studio-offscreen .v13-step-edge,.appearance-motion-preview.studio-offscreen i,html[data-page-hidden=true] .v13-step-edge,html.studio-hidden .v13-step-edge{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.v13-ascent .v11-ascent-step,.v13-step-edge{animation:none!important;transform:none!important}}
+@media(max-width:650px){.v11-author{gap:16px;margin-bottom:20px}.v11-author img,.v11-author-placeholder{width:88px;height:106px;flex-basis:88px;border-radius:15px}.v11-author b{font-size:.95rem}.v11-author small{font-size:.68rem}.v11-reading-heading>small{white-space:normal}.v11-reading-bottom{gap:10px}.v11-section-title{gap:12px}.cardhead>button,.cardhead>.button{max-width:100%}}
+@media print{.v13-step-edge{display:none}.v13-ascent .v11-ascent-step{animation:none!important;transform:none!important}}
+
+.v11-reading-bottom details[open]{flex-basis:100%;width:100%}.v1-title{flex-wrap:wrap}html[data-reading-contrast=strong] .v13-ascent .eyebrow{color:var(--lux-side-ink)}
+/* Outrank the Full-mode animation shorthand, including its play-state. */
+html[data-motion=auto] .v13-ascent.studio-offscreen .v11-ascent-step,
+html[data-motion=auto] .v13-ascent.studio-offscreen .v13-step-edge,
+html[data-page-hidden=true] .v13-ascent .v11-ascent-step,
+html[data-page-hidden=true] .v13-ascent .v13-step-edge,
+html.studio-hidden .v13-ascent .v11-ascent-step,
+html.studio-hidden .v13-ascent .v13-step-edge{animation-play-state:paused!important}
