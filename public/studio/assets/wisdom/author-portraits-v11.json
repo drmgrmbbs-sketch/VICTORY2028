@@ -1,0 +1,70 @@
+{
+  "gandhi": {
+    "author": "Mahatma Gandhi",
+    "path": "assets/legacy/gandhi-v33.webp",
+    "credit": "Existing Victory 2028 Legacy portrait; original subject retained, green background edited.",
+    "license": "Inherited source metadata; no new licensing claim.",
+    "source": "https://www.gandhiheritageportal.org/",
+    "depiction": "Photograph with edited green background",
+    "alt": "Portrait of Mahatma Gandhi",
+    "legacyId": "gandhi",
+    "objectPosition": "50% 20%",
+    "bytes": 52460
+  },
+  "bharati": {
+    "author": "Subramania Bharati",
+    "path": "assets/legacy/bharati-v33.webp",
+    "credit": "Existing Victory 2028 Legacy portrait; original subject retained, green background edited.",
+    "license": "Inherited source metadata; no new licensing claim.",
+    "source": "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=3&relid=148927",
+    "depiction": "Photograph with edited green background",
+    "alt": "Portrait of Subramania Bharati",
+    "legacyId": "bharati",
+    "objectPosition": "50% 20%",
+    "bytes": 51376
+  },
+  "avvaiyar": {
+    "author": "Avvaiyar",
+    "path": "assets/wisdom/authors-v11/avvaiyar.webp",
+    "credit": "Valluvar Vallalar Vattam, 2024, via Wikimedia Commons",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ஒளவையார்_(Avvaiyar).jpg",
+    "depiction": "Artistic depiction",
+    "alt": "Artistic depiction of Avvaiyar",
+    "objectPosition": "50% 18%",
+    "bytes": 16588
+  },
+  "confucius": {
+    "author": "Confucius",
+    "path": "assets/wisdom/authors-v11/confucius.webp",
+    "credit": "Wu Daozi (685–758), Tang-dynasty portrait; Wikimedia Commons crop by TheLoyalOrder",
+    "license": "Public domain (PD-Art/PD-old-100)",
+    "source": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty_(cropped).jpg",
+    "depiction": "Historical artistic depiction",
+    "alt": "Historical artistic depiction of Confucius",
+    "objectPosition": "50% 10%",
+    "bytes": 36248
+  },
+  "tagore": {
+    "author": "Rabindranath Tagore",
+    "path": "assets/wisdom/authors-v11/tagore.webp",
+    "credit": "Unknown photographer, 1930; Tripota database, Wissenschaftliche Bibliothek/Stadtarchiv Trier, via Wikimedia Commons",
+    "license": "Public domain as declared by Wikimedia Commons (PD-old)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_1930.jpg",
+    "depiction": "Archival photograph",
+    "alt": "Archival photograph of Rabindranath Tagore in 1930",
+    "objectPosition": "50% 15%",
+    "bytes": 30812
+  },
+  "vivekananda": {
+    "author": "Swami Vivekananda",
+    "path": "assets/wisdom/authors-v11/vivekananda.webp",
+    "credit": "Thomas Harrison, Chicago, 1893; colourised historical image uploaded by Titodutta, via Wikimedia Commons",
+    "license": "Public domain in the United States (published before 1931), as declared by Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda_1893_Chicago_Pose_color.png",
+    "depiction": "Colourised historical photograph",
+    "alt": "Colourised historical photograph of Swami Vivekananda in Chicago in 1893",
+    "objectPosition": "50% 8%",
+    "bytes": 17920
+  }
+}

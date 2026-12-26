@@ -1,0 +1,120 @@
+{
+  "description": "Locally bundled public HQ preview recordings. Excerpts, re-encoding and fades are described per recording. Original recorded station announcements do not describe the study timetable.",
+  "recordings": [
+    {
+      "file": "assets/rail-audio/kishangarh-horn.mp3",
+      "title": "Kishangarh · platform horn excerpt",
+      "author": "xserra",
+      "license": "CC BY 4.0",
+      "source": "https://freesound.org/people/xserra/sounds/94012/",
+      "category": "horn",
+      "seconds": 3.7,
+      "edited": "Horn segment at 9.8–13.5 seconds of public preview, with short fades and re-encoding.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "assets/rail-audio/haridwar-short-horn.mp3",
+      "title": "Haridwar · short horn excerpt",
+      "author": "CouleurCasquette",
+      "license": "CC BY 3.0",
+      "source": "https://freesound.org/people/CouleurCasquette/sounds/248229/",
+      "category": "horn",
+      "seconds": 3.7,
+      "edited": "Segment at 22.3–26 seconds of public preview, with short fades and re-encoding.",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "file": "assets/rail-audio/kishangarh-station.mp3",
+      "title": "Kishangarh · night platform & horn",
+      "author": "xserra",
+      "license": "CC BY 4.0",
+      "source": "https://freesound.org/people/xserra/sounds/94012/",
+      "category": "station",
+      "seconds": 42,
+      "edited": "Public preview re-encoded at 128 kbps.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "assets/rail-audio/india-carriage.mp3",
+      "title": "India · carriage & track rhythm",
+      "author": "nickcase",
+      "license": "CC0",
+      "source": "https://freesound.org/people/nickcase/sounds/553064/",
+      "category": "movement",
+      "seconds": 65,
+      "edited": "First 65 seconds of public preview, re-encoded at 128 kbps.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "file": "assets/rail-audio/howrah-station.mp3",
+      "title": "Howrah · station voices & journey",
+      "author": "TRP",
+      "license": "CC0",
+      "source": "https://freesound.org/people/TRP/sounds/576489/",
+      "category": "station",
+      "seconds": 65,
+      "edited": "First 65 seconds of public preview, re-encoded at 128 kbps.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "category": "horn",
+      "seconds": 9,
+      "file": "assets/rail-audio/indian-horn.mp3",
+      "title": "Indian railway horn · Kota",
+      "author": "sama66",
+      "license": "CC0",
+      "source": "https://freesound.org/people/sama66/sounds/539919/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "category": "horn",
+      "seconds": 35,
+      "file": "assets/rail-audio/haridwar-horn.mp3",
+      "title": "Indian railway horn · Haridwar",
+      "author": "CouleurCasquette",
+      "license": "CC BY 3.0",
+      "source": "https://freesound.org/people/CouleurCasquette/sounds/248229/",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "category": "movement",
+      "seconds": 45,
+      "file": "assets/rail-audio/indian-passing.mp3",
+      "title": "Indian train approach / passing · Kota",
+      "author": "sama66",
+      "license": "CC0",
+      "source": "https://freesound.org/people/sama66/sounds/539922/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "category": "movement",
+      "seconds": 45,
+      "file": "assets/rail-audio/diesel-departure.mp3",
+      "title": "Indian diesel departure · Vaniyambalam",
+      "author": "arundasstp",
+      "license": "CC BY 4.0",
+      "source": "https://freesound.org/people/arundasstp/sounds/403888/",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "category": "movement",
+      "seconds": 29,
+      "file": "assets/rail-audio/metro-arrival.mp3",
+      "title": "Real Indian Metro arrival · Delhi",
+      "author": "SoundEnsemble / Piotrek Zyla",
+      "license": "CC0",
+      "source": "https://freesound.org/people/SoundEnsemble/sounds/510201/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "category": "station",
+      "seconds": 42,
+      "file": "assets/rail-audio/station-reference.mp3",
+      "title": "Kerala · real station announcement",
+      "author": "egovind",
+      "license": "CC0",
+      "source": "https://freesound.org/people/egovind/sounds/684835/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}

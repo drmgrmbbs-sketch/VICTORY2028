@@ -1,0 +1,18 @@
+{
+  "version": "1.7.3",
+  "fonts": {
+    "source": "DejaVu fonts, Latin/numeric WOFF subsets",
+    "license": "Bitstream Vera license; DejaVu changes public domain",
+    "notice": "FONT-LICENSE.txt"
+  },
+  "art": {
+    "study-etching.svg": "Original decorative architectural and book linework; not a geographic reference"
+  },
+  "reused_images": [
+    "../architecture17/study-hall.webp",
+    "../carousel171/ethics.webp",
+    "../carousel171/kural.webp",
+    "../carousel171/target.webp"
+  ],
+  "note": "Existing logo, portrait and Bookshelf assets are unchanged."
+}
