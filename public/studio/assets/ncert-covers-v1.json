@@ -1,0 +1,40 @@
+{
+  "ncert-science-6-user-20261004": {
+    "cover": "assets/books/science-6-official-v1.webp",
+    "coverSource": "https://www.ncert.nic.in/textbook/pdf/fecu1cc.jpg",
+    "publisher": "NCERT",
+    "sourceNote": "Official NCERT catalogue cover. Source thumbnail approximately 294×420 pixels; edition/reprint year is not inferred.",
+    "width": 291,
+    "height": 419
+  },
+  "ncert-science-7-user-20261004": {
+    "cover": "assets/books/science-7-official-v1.webp",
+    "coverSource": "https://ncert.nic.in/textbook/pdf/gecu1cc.jpg",
+    "publisher": "NCERT",
+    "sourceNote": "Official NCERT catalogue cover. Source thumbnail approximately 294×420 pixels; edition/reprint year is not inferred.",
+    "width": 293,
+    "height": 417
+  },
+  "ncert-science-8-user-20261004": {
+    "cover": "assets/books/science-8-official-v1.webp",
+    "coverSource": "https://ncert.nic.in/textbook/pdf/hecu1cc.jpg",
+    "publisher": "NCERT",
+    "sourceNote": "Official NCERT catalogue cover. Source thumbnail approximately 294×420 pixels; edition/reprint year is not inferred.",
+    "width": 294,
+    "height": 417
+  },
+  "ncert-science-10-user-20261004": {
+    "cover": "assets/books/science-10-official-v1.webp",
+    "coverSource": "https://ncert.nic.in/textbook/pdf/jesc1cc.jpg",
+    "publisher": "NCERT",
+    "sourceNote": "Official NCERT catalogue cover. Source thumbnail approximately 294×420 pixels; edition/reprint year is not inferred.",
+    "width": 294,
+    "height": 420
+  },
+  "ncert-science-9-user-20261004": {
+    "cover": null,
+    "coverSource": "https://www.ncert.nic.in/division/pd/pdf/list_of_publication.pdf",
+    "publisher": "NCERT",
+    "sourceNote": "Use a clean title card. Current NCERT cover endpoint has changed to Exploration, which does not match this older Science chapter list. Do not silently substitute new edition."
+  }
+}
