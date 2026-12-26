@@ -1,0 +1,74 @@
+[
+  {
+    "key": "atlas",
+    "title": "Oxford Student Atlas for India",
+    "requested_edition": "7th edition, 2026",
+    "source_url": "https://oxfordbookstore.com/products/oxford-student-atlas-for-india-7th-competitive-exams-edition",
+    "width": 571,
+    "height": 800,
+    "bytes": 93268
+  },
+  {
+    "key": "certificate",
+    "title": "Certificate Physical and Human Geography",
+    "requested_edition": "2nd edition",
+    "source_url": "https://india.oup.com/product/certificate-physical-and-human-geography-9789354975660/",
+    "width": 357,
+    "height": 500,
+    "bytes": 29816
+  },
+  {
+    "key": "pw",
+    "title": "Modern India Handwritten Notes",
+    "requested_edition": "1st edition requested",
+    "source_url": "https://store.pw.live/products/upsc-modern-indian-handwritten-notes-abhishek-sir",
+    "width": 800,
+    "height": 800,
+    "bytes": 153558
+  },
+  {
+    "key": "art",
+    "title": "Courseware on Indian Art and Culture",
+    "requested_edition": "6th edition",
+    "source_url": "https://www.mheducation.co.in/courseware-on-indian-art-and-culture-9789364448796-india",
+    "width": 611,
+    "height": 800,
+    "bytes": 150768
+  },
+  {
+    "key": "rivers",
+    "title": "Land of the Seven Rivers",
+    "requested_edition": "Edition unspecified",
+    "source_url": "https://www.penguin.co.in/book/land-of-the-seven-rivers-pb/",
+    "width": 423,
+    "height": 650,
+    "bytes": 35624
+  },
+  {
+    "key": "spending",
+    "title": "The Art of Spending Money",
+    "requested_edition": "Edition unspecified",
+    "source_url": "https://harriman.house/books/the-art-of-spending-money/",
+    "width": 500,
+    "height": 800,
+    "bytes": 55104
+  },
+  {
+    "key": "psychology",
+    "title": "The Psychology of Money",
+    "requested_edition": "Edition unspecified",
+    "source_url": "https://harriman.house/books/the-psychology-of-money/",
+    "width": 500,
+    "height": 773,
+    "bytes": 61804
+  },
+  {
+    "key": "atomic",
+    "title": "Atomic Habits",
+    "requested_edition": "Edition unspecified",
+    "source_url": "https://www.penguin.co.in/book/atomic-habits/",
+    "width": 529,
+    "height": 800,
+    "bytes": 74882
+  }
+]

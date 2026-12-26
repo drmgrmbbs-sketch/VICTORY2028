@@ -1,0 +1,12 @@
+{
+  "version": "1.7.1",
+  "assets": [
+    "quote.webp",
+    "target.webp",
+    "kural.webp",
+    "ethics.webp"
+  ],
+  "creator": "OpenAI image generation",
+  "purpose": "Original decorative paired light/dark welcome banner backgrounds. Maps in imagery are decorative, not Atlas study data.",
+  "layout": "Top half light; bottom half dark. Text, records and controls are live HTML."
+}
